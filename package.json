@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "rm -rf out && cp -R offline out",
+    "build:web": "next build",
     "start": "next start",
     "lint": "eslint",
     "test:e2e": "playwright test"
